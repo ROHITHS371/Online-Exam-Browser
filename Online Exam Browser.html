@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Online Exam Browser</title>
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#0f0f0f;
+    color:white;
+}
+
+/* Main Layout */
+.exam-container{
+    display:flex;
+    height:100vh;
+}
+
+/* Left Question Panel */
+.sidebar{
+    width:20%;
+    background:#1a1a1a;
+    padding:20px;
+    border-right:2px solid purple;
+}
+
+.sidebar h3{
+    color:#bb86fc;
+    text-align:center;
+}
+
+.question-list{
+    list-style:none;
+    padding:0;
+}
+
+.question-list li{
+    background:#2b0a3d;
+    margin:10px 0;
+    padding:10px;
+    text-align:center;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.question-list li:hover{
+    background:#6a0dad;
+}
+
+/* Right Content */
+.content{
+    width:80%;
+    padding:40px;
+}
+
+.header{
+    background:linear-gradient(45deg,#6a0dad,#9b30ff);
+    padding:15px;
+    text-align:center;
+    font-size:22px;
+    border-radius:8px;
+}
+
+.question{
+    margin-top:30px;
+    font-size:18px;
+}
+
+.options label{
+    display:block;
+    background:#2b0a3d;
+    padding:10px;
+    margin:10px 0;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.options label:hover{
+    background:#6a0dad;
+}
+
+.btn{
+    margin-top:20px;
+    background:#9b30ff;
+    border:none;
+    padding:10px 20px;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#6a0dad;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="exam-container">
+
+    <!-- Left Side Question Numbers -->
+    <div class="sidebar">
+        <h3>Questions</h3>
+        <ul class="question-list">
+            <li>Question 1</li>
+            <li>Question 2</li>
+            <li>Question 3</li>
+            <li>Question 4</li>
+            <li>Question 5</li>
+        </ul>
+    </div>
+
+    <!-- Right Side Question Content -->
+    <div class="content">
+        <div class="header">
+            Online Exam Browser
+        </div>
+
+        <div class="question">
+            1. What does HTML stand for?
+        </div>
+
+        <div class="options">
+            <label><input type="radio" name="q1"> Hyper Text Markup Language</label>
+            <label><input type="radio" name="q1"> High Tech Modern Language</label>
+            <label><input type="radio" name="q1"> Hyper Transfer Markup Level</label>
+            <label><input type="radio" name="q1"> Home Tool Markup Language</label>
+        </div>
+
+        <button class="btn">Submit</button>
+    </div>
+
+</div>
+
+</body>
+</html>
